@@ -1,0 +1,41 @@
+:root {
+  /* Main colors */
+  --primary-color: #68b631;
+  --primary-hover: #5a9e2a;
+  --secondary-color: #fce403;
+  --accent-color: #007ef0;
+  --orange-accent: #fc6200;
+  
+  /* Background colors */
+  --bg-main: #f8f9fa;
+  --bg-white: #ffffff;
+  --bg-dark: #333333;
+  --bg-casino-dark: #2a2a2a;
+  --bg-casino-darker: #1e1e1e;
+  
+  /* Text colors */
+  --text-primary: #333333;
+  --text-secondary: #666666;
+  --text-light: #555555;
+  --text-white: #ffffff;
+  --text-light-gray: #cccccc;
+  
+  /* Border colors */
+  --border-light: #dddddd;
+  --border-lighter: #eeeeee;
+  
+  /* Status colors */
+  --success-color: #28a745;
+  --error-color: #dc3545;
+  --error-bg: #ffe6e6;
+  --error-border: #ffcccc;
+  
+  /* Badge colors */
+  --badge-new: #68b631;
+  --badge-popular: #fce403;
+  --badge-popular-text: #333333;
+  
+  /* Tag colors */
+  --tag-bg: #007ef0;
+  --tag-text: #ffffff;
+}

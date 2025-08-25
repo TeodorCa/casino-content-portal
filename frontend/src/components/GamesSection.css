@@ -1,0 +1,128 @@
+.games-section {
+  padding: 20px 0;
+}
+
+.games-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.search-input, .category-select {
+  padding: 12px;
+  border: 1px solid var(--border-light);
+  border-radius: 5px;
+  font-size: 16px;
+  width: 100%;
+}
+
+.search-input:focus, .category-select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(104, 182, 49, 0.2);
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.game-card {
+  background: var(--bg-white);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.game-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.game-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.game-info {
+  padding: 15px;
+  position: relative;
+  background: linear-gradient(135deg, var(--bg-casino-dark), var(--bg-casino-darker));
+}
+
+.game-title {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-white);
+}
+
+.game-provider {
+  margin: 0;
+  color: var(--text-light-gray);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.game-badge {
+  position: absolute;
+  top: -8px;
+  right: 15px;
+  padding: 4px 8px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.game-badge.new {
+  background: var(--badge-new);
+  color: var(--text-white);
+}
+
+.game-badge.popular {
+  background: var(--badge-popular);
+  color: var(--badge-popular-text);
+}
+
+.no-results {
+  text-align: center;
+  padding: 40px;
+  color: var(--text-secondary);
+  font-size: 16px;
+}
+
+@media (min-width: 768px) {
+    .games-filters {
+      flex-direction: row;
+      gap: 20px;
+    }
+    
+    .search-input, .category-select {
+      flex: 1;
+    }
+    
+    .games-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+    }
+    
+    .game-image {
+      height: 180px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .games-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+    
+    .game-image {
+      height: 200px;
+    }
+}

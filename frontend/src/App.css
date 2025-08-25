@@ -1,0 +1,59 @@
+@import './variables.css';
+body {
+  background-color: #1a1a1a;
+}
+
+.app {
+  padding: 0 15px;
+  max-width: 100%;
+}
+
+.app-header {
+  background: var(--bg-dark);
+  color: var(--text-white);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+.app-header h1 {
+  margin: 0 0 15px 0;
+  text-align: center;
+  font-size: 24px;
+}
+
+.loading, .error {
+  text-align: center;
+  padding: 40px;
+  font-size: 38px;
+  color: #ffffff;
+}
+
+.error {
+  color: var(--error-color);
+  background: var(--error-bg);
+  border: 1px solid var(--error-border);
+  border-radius: 5px;
+}
+
+@media (min-width: 768px) {
+  .app {
+    padding: 0 30px;
+  }
+  
+  .app-header h1 {
+    font-size: 28px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .app {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+  
+  .app-header h1 {
+    font-size: 32px;
+  }
+}

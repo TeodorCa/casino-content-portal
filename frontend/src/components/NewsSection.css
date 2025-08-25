@@ -1,0 +1,139 @@
+.news-section {
+  padding: 20px 0;
+}
+
+.news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.news-card {
+  background: var(--bg-white);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.news-header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.news-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333333;
+}
+
+.news-date {
+  color: #666666;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.news-snippet {
+  margin: 0 0 15px 0;
+  color: #666666;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.news-tags {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.news-tag {
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  margin-top: 12px;
+  padding: 4px 8px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.read-article-btn {
+  background: transparent;
+  color: var(--orange-accent);
+  border: 2px solid var(--orange-accent);
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.read-article-btn:hover {
+  background: rgba(252, 98, 0, 0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 15px rgba(252, 98, 0, 0.2);
+  transform: translateY(-1px);
+}
+
+.news-full-content {
+  /* margin-top: 20px; */
+  padding-top: 20px;
+  /* border-top: 1px solid #eeeeee; */
+}
+
+.news-full-content p {
+  line-height: 1.6;
+  color: #555555;
+  font-size: 14px;
+  margin: 0;
+}
+
+.content-separator {
+  margin: 15px 0;
+  height: 1px;
+  background: #eeeeee;
+}
+
+@media (min-width: 768px) {
+  .news-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  
+  .news-title {
+    font-size: 20px;
+  }
+  
+  .news-snippet {
+    font-size: 15px;
+  }
+  
+  .news-date {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  
+  .news-card {
+    padding: 25px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .news-card {
+    padding: 30px;
+  }
+  
+  .news-title {
+    font-size: 22px;
+  }
+}
